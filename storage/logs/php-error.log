@@ -1,0 +1,337 @@
+[2026-12-19T21:59:14+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T21:59:20+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T21:59:22+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T21:59:24+00:00] Handler App\Controllers\App\Controllers\AuthController@registerForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/register')
+#1 {main}
+
+[2026-12-19T21:59:27+00:00] Handler App\Controllers\App\Controllers\AuthController@loginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/login')
+#1 {main}
+
+[2026-12-19T21:59:28+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T21:59:29+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T21:59:30+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T21:59:30+00:00] Handler App\Controllers\App\Controllers\FlightStatusController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/flight-status')
+#1 {main}
+
+[2026-12-19T21:59:32+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T21:59:33+00:00] Handler App\Controllers\App\Controllers\AuthController@registerForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/register')
+#1 {main}
+
+[2026-12-19T21:59:34+00:00] Handler App\Controllers\App\Controllers\AuthController@adminLoginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/admin/login')
+#1 {main}
+
+[2026-12-19T21:59:37+00:00] Handler App\Controllers\App\Controllers\FlightStatusController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/flight-status')
+#1 {main}
+
+[2026-12-19T21:59:38+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T21:59:42+00:00] Handler App\Controllers\App\Controllers\AuthController@loginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/login')
+#1 {main}
+
+[2026-12-19T21:59:50+00:00] Handler App\Controllers\App\Controllers\FlightStatusController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/flight-status')
+#1 {main}
+
+[2026-12-19T21:59:51+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T21:59:54+00:00] Handler App\Controllers\App\Controllers\HomeController@currency not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('POST', '/currency')
+#1 {main}
+
+[2026-12-19T21:59:56+00:00] Handler App\Controllers\App\Controllers\HomeController@currency not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('POST', '/currency')
+#1 {main}
+
+[2026-12-19T22:00:00+00:00] Handler App\Controllers\App\Controllers\HomeController@currency not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('POST', '/currency')
+#1 {main}
+
+[2026-12-19T22:02:25+00:00] Handler App\Controllers\App\Controllers\HomeController@currency not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('POST', '/currency')
+#1 {main}
+
+[2026-12-19T22:02:29+00:00] Handler App\Controllers\App\Controllers\HomeController@currency not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('POST', '/currency')
+#1 {main}
+
+[2026-12-19T22:02:29+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T22:02:30+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T22:02:31+00:00] Handler App\Controllers\App\Controllers\FlightStatusController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/flight-status')
+#1 {main}
+
+[2026-12-19T22:02:31+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:06:42+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:07:51+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:07:52+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:07:53+00:00] Handler App\Controllers\App\Controllers\FlightStatusController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/flight-status')
+#1 {main}
+
+[2026-12-19T22:07:55+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T22:07:56+00:00] Handler App\Controllers\App\Controllers\AuthController@loginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/login')
+#1 {main}
+
+[2026-12-19T22:07:57+00:00] Handler App\Controllers\App\Controllers\AuthController@registerForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/register')
+#1 {main}
+
+[2026-12-19T22:07:59+00:00] Handler App\Controllers\App\Controllers\AuthController@registerForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/register')
+#1 {main}
+
+[2026-12-19T22:08:00+00:00] Handler App\Controllers\App\Controllers\AuthController@adminLoginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/admin/login')
+#1 {main}
+
+[2026-12-19T22:08:01+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:08:04+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:08:05+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T22:08:37+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:08:38+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:08:38+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T22:08:40+00:00] Handler App\Controllers\App\Controllers\FlightStatusController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/flight-status')
+#1 {main}
+
+[2026-12-19T22:08:41+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:08:41+00:00] Handler App\Controllers\App\Controllers\FlightStatusController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/flight-status')
+#1 {main}
+
+[2026-12-19T22:08:42+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T22:08:43+00:00] Handler App\Controllers\App\Controllers\AuthController@registerForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/register')
+#1 {main}
+
+[2026-12-19T22:08:43+00:00] Handler App\Controllers\App\Controllers\AuthController@loginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/login')
+#1 {main}
+
+[2026-12-19T22:08:45+00:00] Handler App\Controllers\App\Controllers\FlightStatusController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/flight-status')
+#1 {main}
+
+[2026-12-19T22:08:45+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T22:08:48+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:09:57+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:09:58+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:09:59+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:09:59+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:10:01+00:00] Handler App\Controllers\App\Controllers\FlightStatusController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/flight-status')
+#1 {main}
+
+[2026-12-19T22:10:02+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T22:10:05+00:00] Handler App\Controllers\App\Controllers\HomeController@currency not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('POST', '/currency')
+#1 {main}
+
+[2026-12-19T22:10:05+00:00] Handler App\Controllers\App\Controllers\AuthController@loginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/login')
+#1 {main}
+
+[2026-12-19T22:10:06+00:00] Handler App\Controllers\App\Controllers\AuthController@loginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/login')
+#1 {main}
+
+[2026-12-19T22:10:07+00:00] Handler App\Controllers\App\Controllers\AuthController@loginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/login')
+#1 {main}
+
+[2026-12-19T22:10:07+00:00] Handler App\Controllers\App\Controllers\AuthController@loginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/login')
+#1 {main}
+
+[2026-12-19T22:10:08+00:00] Handler App\Controllers\App\Controllers\AuthController@loginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/login')
+#1 {main}
+
+[2026-12-19T22:10:08+00:00] Handler App\Controllers\App\Controllers\AuthController@loginForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/login')
+#1 {main}
+
+[2026-12-19T22:10:11+00:00] Handler App\Controllers\App\Controllers\AuthController@registerForm not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/register')
+#1 {main}
+
+[2026-12-19T22:10:13+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T22:10:14+00:00] Handler App\Controllers\App\Controllers\FlightStatusController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/flight-status')
+#1 {main}
+
+[2026-12-19T22:10:15+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:10:17+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:11:14+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:11:14+00:00] Handler App\Controllers\App\Controllers\HomeController@currency not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('POST', '/currency')
+#1 {main}
+
+[2026-12-19T22:11:15+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:11:16+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:11:17+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:11:18+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T22:11:20+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:11:20+00:00] Handler App\Controllers\App\Controllers\ManageBookingController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/manage')
+#1 {main}
+
+[2026-12-19T22:11:21+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:11:58+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:11:59+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:12:00+00:00] Handler App\Controllers\App\Controllers\HomeController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/')
+#1 {main}
+
+[2026-12-19T22:12:01+00:00] Handler App\Controllers\App\Controllers\FlightStatusController@index not found in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php:63
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/flight-status')
+#1 {main}
+
+[19-Dec-2026 22:29:28 UTC] PHP Warning:  Undefined array key "has_cabin" in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Services/BookingService.php on line 67
+[19-Dec-2026 22:29:43 UTC] PHP Warning:  Undefined array key "has_cabin" in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Services/BookingService.php on line 67
+[19-Dec-2026 22:42:36 UTC] PHP Warning:  Undefined array key "has_cabin" in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Services/BookingService.php on line 67
+[19-Dec-2026 22:43:59 UTC] PHP Warning:  Undefined array key "has_cabin" in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Services/BookingService.php on line 67
+[2026-12-20T00:49:18+00:00] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'orbital_airlines.saved_payment_methods' doesn't exist in /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Database.php:61
+#0 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Database.php(61): PDO->prepare('DELETE FROM sav...')
+#1 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Models/SavedPaymentMethod.php(12): App\Core\Database::execute('DELETE FROM sav...', Array)
+#2 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Controllers/BookingController.php(351): App\Models\SavedPaymentMethod::forUser(6)
+#3 [internal function]: App\Controllers\BookingController->payment()
+#4 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/app/Core/Router.php(69): call_user_func_array(Array, Array)
+#5 /Applications/XAMPP/xamppfiles/htdocs/orbital-airline-app/public/index.php(47): App\Core\Router->dispatch('GET', '/booking/paymen...')
+#6 {main}
+

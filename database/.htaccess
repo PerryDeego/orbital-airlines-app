@@ -1,0 +1,2 @@
+# Deny web access to database scripts and dumps.
+Require all denied

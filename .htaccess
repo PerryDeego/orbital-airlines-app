@@ -1,0 +1,13 @@
+# Convenience redirect: /orbital-airline-app/ → /orbital-airline-app/public/
+<FilesMatch "^\.env(?:\..*)?$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^$ public/ [R=301,L]
+</IfModule>
+# Block direct web access to application internals when the project root is exposed.
+<IfModule mod_rewrite.c>
+    RewriteRule ^(app|config|database|storage|tests)/ - [F,L]
+</IfModule>
