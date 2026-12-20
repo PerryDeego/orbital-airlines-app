@@ -1,30 +1,9 @@
 ##WELCOME TO THIS PHP PROJECT FOR WEB SYSTEMS##
 
 
-orbital-airline-app/
-├── app/
-│   ├── Controllers/
-│   │   ├── Admin/                # Admin-only logic
-│   │   │   ├── DashboardController.php
-│   │   │   └── FlightManageController.php
-│   │   ├── FlightController.php  # Passenger-facing logic
-│   │   └── BookingController.php
-│   ├── Models/                   # SHARED between Passenger & Admin
-│   │   ├── Flight.php
-│   │   ├── Booking.php
-│   │   └── User.php
-│   ├── Middleware/               # Security & Role checks
-│   │   └── AuthMiddleware.php
-│   └── Views/
-│       ├── admin/                # Admin HTML templates & layouts
-│       │   ├── layouts/main.php
-│       │   └── flights/create.php
-│       └── passenger/            # Public HTML templates & layouts
-│           ├── layouts/main.php
-│           └── flights/search.php
+orbital-airline-app
 
-
-Ensure • Site relies heavily on instant browser calculations—toggling between one-way and round-trip forms, adding passenger counts, clicking seats on an aircraft cabin map, and recalculating ticket + baggage totals in real time. 
+The site relies heavily on instant browser calculations—toggling between one-way and round-trip forms, adding passenger counts, clicking seats on an aircraft cabin map, and recalculating ticket + baggage totals in real time. 
 ---
 ---
 
